@@ -1,1 +1,1 @@
-Welcome to the digits-meta wiki!
+About the Digits Project Wiki
